@@ -8,12 +8,13 @@
     gap: 2rem;
 }
 h1{
-    color: red;
+    color: #ffd700;
+text-shadow: -1px 0 #fff, 0 1px #fff, 1px 0 #fff, 0 -1px #fff;    
 }
 p{
     width: 60%;
     margin-inline: auto;
-    color: blue;
+    color: #fff;
 }
 
 .face{
@@ -31,6 +32,7 @@ a{
     padding: 1rem;
     color: #fff;
     text-decoration: none;
+    transition: all 0.3s;
 }
 a:hover{
     text-decoration: underline;
